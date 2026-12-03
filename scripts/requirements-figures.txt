@@ -1,0 +1,2 @@
+# Optional documentation tooling; separate from the training environments.
+PyMuPDF==1.26.5

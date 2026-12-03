@@ -1,0 +1,144 @@
+{
+  "episodes": [
+    {
+      "episode": 1,
+      "return": 4492.962457139312,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 2,
+      "return": 4392.199297462908,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 3,
+      "return": 3806.8567684062364,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 4,
+      "return": 4391.801804021282,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 5,
+      "return": 4472.775091880196,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 6,
+      "return": 4394.268237471478,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 7,
+      "return": 4492.962457139312,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 8,
+      "return": 4492.962457139312,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 9,
+      "return": 4484.546085737476,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 10,
+      "return": 4392.199297462908,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 11,
+      "return": 4304.468741560607,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 12,
+      "return": 4409.592178871556,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 13,
+      "return": 4405.026296380636,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 14,
+      "return": 4304.468741560607,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 15,
+      "return": 4232.498279268702,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 16,
+      "return": 4290.495012350295,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 17,
+      "return": 4409.592178871556,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 18,
+      "return": 4404.3234192693235,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 19,
+      "return": 4510.679144976677,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 20,
+      "return": 4482.46758286363,
+      "steps": 250,
+      "success": true
+    }
+  ],
+  "num_episodes": 20,
+  "return_mean": 4378.357276491699,
+  "return_std": 151.43021183602917,
+  "steps_mean": 250.0,
+  "success_rate": 1.0,
+  "video": {
+    "episode": 1,
+    "return": 4492.962457139312,
+    "steps": 250,
+    "success": true,
+    "path": "results/metaworld/disassemble.mp4",
+    "fps": 25,
+    "selection": "success",
+    "width": 300,
+    "height": 300
+  },
+  "benchmark": "metaworld",
+  "task": "disassemble",
+  "weights": "weights/metaworld/disassemble.pt",
+  "env_seed": 1000
+}

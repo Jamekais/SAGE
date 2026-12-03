@@ -1,0 +1,29 @@
+agent:
+  _target_: agents.SAGE.SAGEAgent
+  # Set from the environment specs at startup.
+  obs_shape: ???
+  state_shape: ???
+  action_shape: ???
+  device: ${device}
+  actor_lr: ${actor_lr}
+  critic_lr: ${critic_lr}
+  encoder_lr: ${encoder_lr}
+  feature_dim: ${feature_dim}
+  hidden_dim: 1024
+  critic_target_tau: 0.01
+  num_expl_steps: 2000
+  update_every_steps: 2
+  stddev_schedule: ${stddev_schedule}
+  beta_schedule: ${beta_schedule}  # Weight on teacher value distillation.
+  alpha_schedule: ${alpha_schedule}  # Probability of using the teacher to collect data.
+  stddev_clip: 0.3
+  latent_a_dim: ${latent_a_dim}
+  discount: ${discount}
+  batch_size: ${batch_size}
+  multi_step: ${multistep}
+  nce: ${nce}
+
+method: "SAGE"
+nce: true
+latent_a_dim: none
+batch_size: 1024

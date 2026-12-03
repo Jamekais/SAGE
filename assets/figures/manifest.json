@@ -1,0 +1,98 @@
+{
+  "generator": "scripts/build_readme_figures.py",
+  "pymupdf_version": "1.26.5",
+  "figures": {
+    "sage-overview.svg": {
+      "columns": 1,
+      "sources": [
+        {
+          "file": "SAGE-framework-simple.pdf",
+          "sha256": "8dc87142f38bca9301dffa4c753dbf9acc796e9b7ea7b59148578ae194600fdb"
+        }
+      ],
+      "svg_sha256": "036fe14ae7d0419d9933981eb5cf353cdb3db667d3c6a81fc9515ec04c273fb6"
+    },
+    "results-dmc.svg": {
+      "columns": 3,
+      "sources": [
+        {
+          "file": "Humanoidrun.pdf",
+          "sha256": "0a63c061b49a41222018356d4e546f65a9058762ce19368a2b8ac2be17f5325c"
+        },
+        {
+          "file": "Dogwalk.pdf",
+          "sha256": "2d2e39141e971071aa18d374cffc04fa425375acadbfa23b430ae174b847fd2b"
+        },
+        {
+          "file": "Humanoidwalk.pdf",
+          "sha256": "79dbb37328fad5a48091b9a91cb4a138bc0d34bf3d70a6d787eadc8bed6d68b1"
+        },
+        {
+          "file": "Dogstand.pdf",
+          "sha256": "7477be4ada213d4a84adbe4078767976bf4fd5385dd5af889d979083be5c2470"
+        },
+        {
+          "file": "Dogtrot.pdf",
+          "sha256": "89ae37e19c697fe661ddfe4a92cdcddfb5110219669e216f6b9eb449cba56b85"
+        },
+        {
+          "file": "Humanoidstand.pdf",
+          "sha256": "7ac3ce1d706e746ccd47e72a507fa08807fb906e169284594188d2b19ca090c9"
+        },
+        {
+          "file": "legend.pdf",
+          "sha256": "4442493a305c9f2abb07f29be643f25855dd309690403e38bf8c570592d27112"
+        }
+      ],
+      "svg_sha256": "f2f5ecbd13d93521367464d29037b62ec2bd774f54f6a78be88a1c48539c6905"
+    },
+    "results-metaworld.svg": {
+      "columns": 2,
+      "sources": [
+        {
+          "file": "Disassemble.pdf",
+          "sha256": "45ea4e0fa477555cfa2bf4ab250a1414a115a45f40ae314781b1c6b74e5746ae"
+        },
+        {
+          "file": "Basketball.pdf",
+          "sha256": "772b8990c9721089a336d14419e1560f2c6db259c659bc3d73eae4b1456a70fa"
+        },
+        {
+          "file": "Soccer.pdf",
+          "sha256": "fab8b24ea0dbbbece76967a3a62f07ac4335e71e115896f217eb48a9ac2ca024"
+        },
+        {
+          "file": "Handinsert.pdf",
+          "sha256": "ee391366ddbf772222401438e3177de802a34d3398f64fc78f4284680c310110"
+        },
+        {
+          "file": "legend.pdf",
+          "sha256": "4442493a305c9f2abb07f29be643f25855dd309690403e38bf8c570592d27112"
+        }
+      ],
+      "svg_sha256": "24e57567bdeaa054fbce47105c1cfcd6c4293e7c89ce57a8d04c1f9d71cd12f5"
+    },
+    "results-adroit.svg": {
+      "columns": 3,
+      "sources": [
+        {
+          "file": "Pen.pdf",
+          "sha256": "6a7119c906781c17576c7f43b6ee71917792666bc8307676edab956152545cb2"
+        },
+        {
+          "file": "Door.pdf",
+          "sha256": "f9b3d9ad5e20b8bee631f68f390d6be38510a18291142cfbb0ce4c26f0fee34f"
+        },
+        {
+          "file": "Hammer.pdf",
+          "sha256": "af1e872d049659ef55167569ebb7a937afc17601bfa748aa1d5c5b4e62ff644c"
+        },
+        {
+          "file": "legend.pdf",
+          "sha256": "4442493a305c9f2abb07f29be643f25855dd309690403e38bf8c570592d27112"
+        }
+      ],
+      "svg_sha256": "397bd980d70de076b60f05cb025d21acd21f0153b47ed2d73aa7244f8ede83bb"
+    }
+  }
+}

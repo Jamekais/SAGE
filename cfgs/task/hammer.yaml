@@ -1,0 +1,6 @@
+defaults:
+  - adroit
+  - _self_
+
+task_name: hammer
+benchmark: adroit

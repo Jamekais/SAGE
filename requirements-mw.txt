@@ -1,0 +1,28 @@
+# Meta-World: Python 3.10, Linux x86_64, CUDA 11.8.
+# Versions match docs/installation.md and the verified newMW environment.
+# Install from the repository root: python -m pip install -r requirements-mw.txt
+# Keep this environment separate from the DMC/Adroit environment.
+
+# Provides the pinned CUDA 11.8 PyTorch wheels alongside the default package index.
+--extra-index-url https://download.pytorch.org/whl/cu118
+
+absl-py==2.4.0
+dm-control==1.0.17
+dm-env==1.6
+dm-tree==0.1.10
+gym==0.26.2
+gym-notices==0.1.0
+gymnasium==1.1.1
+hydra-core==1.3.2
+hydra-submitit-launcher==1.2.0
+imageio==2.37.3
+matplotlib==3.10.9
+mujoco==3.3.0
+metaworld==3.0.0
+numpy==1.23.5
+opencv-python==4.11.0.86
+tensorboard==2.20.0
+termcolor==3.3.0
+torch==2.1.1+cu118
+torchvision==0.16.1+cu118
+tqdm==4.67.3

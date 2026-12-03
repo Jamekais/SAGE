@@ -1,0 +1,144 @@
+{
+  "episodes": [
+    {
+      "episode": 1,
+      "return": 4478.9210986955,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 2,
+      "return": 4343.225608671644,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 3,
+      "return": 4409.965745203215,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 4,
+      "return": 3745.1471766878253,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 5,
+      "return": 4411.577655793513,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 6,
+      "return": 1769.2812090312063,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 7,
+      "return": 4478.9210986955,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 8,
+      "return": 4478.9210986955,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 9,
+      "return": 4412.793947389349,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 10,
+      "return": 4343.225608671644,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 11,
+      "return": 4321.546141237639,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 12,
+      "return": 4504.284548970031,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 13,
+      "return": 4495.6952809204795,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 14,
+      "return": 4321.546141237639,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 15,
+      "return": 4270.729490044871,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 16,
+      "return": 4431.881528991884,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 17,
+      "return": 4504.284548970031,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 18,
+      "return": 4326.4272008639255,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 19,
+      "return": 12.465736331603996,
+      "steps": 250,
+      "success": false
+    },
+    {
+      "episode": 20,
+      "return": 4402.004186684555,
+      "steps": 250,
+      "success": true
+    }
+  ],
+  "num_episodes": 20,
+  "return_mean": 4023.142252589377,
+  "return_std": 1092.0491515836645,
+  "steps_mean": 250.0,
+  "success_rate": 0.95,
+  "video": {
+    "episode": 1,
+    "return": 4478.9210986955,
+    "steps": 250,
+    "success": true,
+    "path": "results/metaworld/basketball.mp4",
+    "fps": 25,
+    "selection": "success",
+    "width": 300,
+    "height": 300
+  },
+  "benchmark": "metaworld",
+  "task": "basketball",
+  "weights": "weights/metaworld/basketball.pt",
+  "env_seed": 1000
+}

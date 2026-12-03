@@ -1,0 +1,6 @@
+defaults:
+  - hard
+  - _self_
+
+task_name: humanoid_run
+benchmark: dmc

@@ -1,0 +1,84 @@
+{
+  "columns": 6,
+  "duration_seconds": 6,
+  "fps": "10",
+  "tile_size": 220,
+  "palette_colors": 128,
+  "clips": [
+    {
+      "benchmark": "DMC",
+      "task": "Humanoid Run",
+      "source": "evaluation/results/dmc/humanoid_run.mp4",
+      "start_seconds": 2
+    },
+    {
+      "benchmark": "DMC",
+      "task": "Humanoid Walk",
+      "source": "evaluation/results/dmc/humanoid_walk.mp4",
+      "start_seconds": 2
+    },
+    {
+      "benchmark": "DMC",
+      "task": "Humanoid Stand",
+      "source": "evaluation/results/dmc/humanoid_stand.mp4",
+      "start_seconds": 2
+    },
+    {
+      "benchmark": "DMC",
+      "task": "Dog Walk",
+      "source": "evaluation/results/dmc/dog_walk.mp4",
+      "start_seconds": 2
+    },
+    {
+      "benchmark": "DMC",
+      "task": "Dog Stand",
+      "source": "evaluation/results/dmc/dog_stand.mp4",
+      "start_seconds": 2
+    },
+    {
+      "benchmark": "DMC",
+      "task": "Dog Trot",
+      "source": "evaluation/results/dmc/dog_trot.mp4",
+      "start_seconds": 2
+    },
+    {
+      "benchmark": "Meta-World",
+      "task": "Hand Insert",
+      "source": "evaluation/results/metaworld/hand-insert.mp4",
+      "start_seconds": 0,
+      "rotation_degrees": 180
+    },
+    {
+      "benchmark": "Meta-World",
+      "task": "Soccer",
+      "source": "evaluation/results/metaworld/soccer.mp4",
+      "start_seconds": 0,
+      "rotation_degrees": 180
+    },
+    {
+      "benchmark": "Meta-World",
+      "task": "Disassemble",
+      "source": "evaluation/results/metaworld/disassemble.mp4",
+      "start_seconds": 0,
+      "rotation_degrees": 180
+    },
+    {
+      "benchmark": "Adroit",
+      "task": "Pen",
+      "source": "evaluation/results/adroit/pen.mp4",
+      "start_seconds": 0
+    },
+    {
+      "benchmark": "Adroit",
+      "task": "Door",
+      "source": "evaluation/results/adroit/door.mp4",
+      "start_seconds": 0
+    },
+    {
+      "benchmark": "Adroit",
+      "task": "Hammer",
+      "source": "evaluation/results/adroit/hammer.mp4",
+      "start_seconds": 0
+    }
+  ]
+}

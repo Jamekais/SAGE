@@ -1,0 +1,6 @@
+defaults:
+  - easy
+  - _self_
+
+task_name: finger_turn_hard
+benchmark: dmc

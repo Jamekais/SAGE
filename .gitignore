@@ -1,0 +1,56 @@
+# IDE and operating-system files.
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python bytecode, tooling caches, and build artifacts.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# Local Python environments.
+/.venv/
+/venv/
+/.conda/
+
+# Training runs, replay data, and Hydra launcher output.
+/exp_local/
+/evaluation/exp_local/
+/outputs/
+/multirun/
+/buffer/
+/.hydra/
+/.submitit/
+/snapshot.pt
+/train.csv
+/eval.csv
+
+# Historical upstream RRL experiment logs and stray placeholder files.
+# These are not SAGE benchmark results or runtime dependencies.
+/rrl-dependencies/experiment_logs/
+/rrl-dependencies/test
+
+# Local videos used as DMC background distractors.
+/distractors/
+
+# Local environment variables.
+.env
+.env.*
+!.env.example
+
+# Local manuscript reference, excluded from the public repository.
+/cas-dc-sample.pdf
+
+# Local vector PDF sources; public display figures live in assets/figures/.
+/Main Benchmark/
+
+# Bundled Adroit source files are included normally.
+# Keep the generated-file exclusions above active inside those directories.

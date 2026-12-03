@@ -1,0 +1,6 @@
+defaults:
+  - metaworld
+  - _self_
+
+task_name: disassemble
+benchmark: mw

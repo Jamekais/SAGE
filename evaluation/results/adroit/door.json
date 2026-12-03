@@ -1,0 +1,144 @@
+{
+  "episodes": [
+    {
+      "episode": 1,
+      "return": 167.04715748514377,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 2,
+      "return": 165.82569134007713,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 3,
+      "return": 167.77854482890564,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 4,
+      "return": 165.719659139785,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 5,
+      "return": 166.78517802284134,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 6,
+      "return": 168.80037459672374,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 7,
+      "return": 166.23857914126862,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 8,
+      "return": 165.69258048254335,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 9,
+      "return": 166.47704651104397,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 10,
+      "return": 167.28981768989976,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 11,
+      "return": 168.7558795137093,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 12,
+      "return": 167.51038745490555,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 13,
+      "return": 166.8087309862278,
+      "steps": 100,
+      "success": false
+    },
+    {
+      "episode": 14,
+      "return": 166.6030881168082,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 15,
+      "return": 168.32490555424798,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 16,
+      "return": 166.5461096112176,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 17,
+      "return": 167.64850489156663,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 18,
+      "return": 166.2357331311448,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 19,
+      "return": 167.80874729800558,
+      "steps": 100,
+      "success": true
+    },
+    {
+      "episode": 20,
+      "return": 167.5085208312465,
+      "steps": 100,
+      "success": true
+    }
+  ],
+  "num_episodes": 20,
+  "return_mean": 167.0702618313656,
+  "return_std": 0.9186518557788405,
+  "steps_mean": 100.0,
+  "success_rate": 0.95,
+  "video": {
+    "episode": 1,
+    "return": 167.04715748514377,
+    "steps": 100,
+    "success": true,
+    "path": "results/adroit/door.mp4",
+    "fps": 25,
+    "selection": "success",
+    "width": 300,
+    "height": 300
+  },
+  "benchmark": "adroit",
+  "task": "door",
+  "weights": "weights/adroit/door.pt",
+  "env_seed": 1000
+}

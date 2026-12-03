@@ -1,0 +1,144 @@
+{
+  "episodes": [
+    {
+      "episode": 1,
+      "return": 8.217830010644558,
+      "steps": 250,
+      "success": false
+    },
+    {
+      "episode": 2,
+      "return": 3204.2671682947207,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 3,
+      "return": 3386.649571543562,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 4,
+      "return": 3816.5187238489625,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 5,
+      "return": 730.3644493908181,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 6,
+      "return": 4406.621447098773,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 7,
+      "return": 8.217830010644558,
+      "steps": 250,
+      "success": false
+    },
+    {
+      "episode": 8,
+      "return": 8.217830010644558,
+      "steps": 250,
+      "success": false
+    },
+    {
+      "episode": 9,
+      "return": 30.832544814583606,
+      "steps": 250,
+      "success": false
+    },
+    {
+      "episode": 10,
+      "return": 3204.2671682947207,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 11,
+      "return": 88.0612323249816,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 12,
+      "return": 4376.086429510599,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 13,
+      "return": 10.344873564817904,
+      "steps": 250,
+      "success": false
+    },
+    {
+      "episode": 14,
+      "return": 88.0612323249816,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 15,
+      "return": 4445.773310262501,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 16,
+      "return": 3806.884302761057,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 17,
+      "return": 4376.086429510599,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 18,
+      "return": 4175.582002081808,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 19,
+      "return": 1156.2578185046343,
+      "steps": 250,
+      "success": true
+    },
+    {
+      "episode": 20,
+      "return": 4235.020548174293,
+      "steps": 250,
+      "success": true
+    }
+  ],
+  "num_episodes": 20,
+  "return_mean": 2278.1166371169174,
+  "return_std": 1897.4643947172997,
+  "steps_mean": 250.0,
+  "success_rate": 0.75,
+  "video": {
+    "episode": 2,
+    "return": 3204.2671682947207,
+    "steps": 250,
+    "success": true,
+    "path": "results/metaworld/hand-insert.mp4",
+    "fps": 25,
+    "selection": "success",
+    "width": 300,
+    "height": 300
+  },
+  "benchmark": "metaworld",
+  "task": "hand-insert",
+  "weights": "weights/metaworld/hand-insert.pt",
+  "env_seed": 1000
+}

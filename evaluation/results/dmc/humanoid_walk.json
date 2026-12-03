@@ -1,0 +1,122 @@
+{
+  "episodes": [
+    {
+      "episode": 1,
+      "return": 847.7310158757978,
+      "steps": 500
+    },
+    {
+      "episode": 2,
+      "return": 837.9772371792563,
+      "steps": 500
+    },
+    {
+      "episode": 3,
+      "return": 899.6960329668657,
+      "steps": 500
+    },
+    {
+      "episode": 4,
+      "return": 748.3059487322062,
+      "steps": 500
+    },
+    {
+      "episode": 5,
+      "return": 811.8555583014278,
+      "steps": 500
+    },
+    {
+      "episode": 6,
+      "return": 859.2615503519869,
+      "steps": 500
+    },
+    {
+      "episode": 7,
+      "return": 867.1958298917726,
+      "steps": 500
+    },
+    {
+      "episode": 8,
+      "return": 891.3182834690043,
+      "steps": 500
+    },
+    {
+      "episode": 9,
+      "return": 803.9676578797823,
+      "steps": 500
+    },
+    {
+      "episode": 10,
+      "return": 894.5849115709699,
+      "steps": 500
+    },
+    {
+      "episode": 11,
+      "return": 891.5161285077289,
+      "steps": 500
+    },
+    {
+      "episode": 12,
+      "return": 894.4674113001812,
+      "steps": 500
+    },
+    {
+      "episode": 13,
+      "return": 897.8869161131062,
+      "steps": 500
+    },
+    {
+      "episode": 14,
+      "return": 892.6890811097492,
+      "steps": 500
+    },
+    {
+      "episode": 15,
+      "return": 893.0060382327073,
+      "steps": 500
+    },
+    {
+      "episode": 16,
+      "return": 866.1644343286617,
+      "steps": 500
+    },
+    {
+      "episode": 17,
+      "return": 890.7657549663154,
+      "steps": 500
+    },
+    {
+      "episode": 18,
+      "return": 891.0836297243343,
+      "steps": 500
+    },
+    {
+      "episode": 19,
+      "return": 895.7439588026546,
+      "steps": 500
+    },
+    {
+      "episode": 20,
+      "return": 2.1835140017757038,
+      "steps": 500
+    }
+  ],
+  "num_episodes": 20,
+  "return_mean": 823.8700446653144,
+  "return_std": 192.4991324163181,
+  "steps_mean": 500.0,
+  "video": {
+    "episode": 3,
+    "return": 899.6960329668657,
+    "steps": 500,
+    "path": "results/dmc/humanoid_walk.mp4",
+    "fps": 25,
+    "selection": "best_return",
+    "width": 300,
+    "height": 300
+  },
+  "benchmark": "dmc",
+  "task": "humanoid_walk",
+  "weights": "weights/dmc/humanoid_walk.pt",
+  "env_seed": 1000
+}

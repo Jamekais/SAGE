@@ -15,7 +15,7 @@ The framework diagram expresses handover and value transfer using increasing stu
 
 The task configurations decrease the teacher weights over training. This increases the student's rollout share and its own TD weight, consistent with the schematic above. The implementation trains Gaussian latent-transition predictors with negative log likelihood and uses two independently augmented visual views for contrastive alignment.
 
-Schedules are evaluated in policy decision steps, while training budgets are specified in environment frames. With the default `action_repeat=2`, these counts differ by a factor of two; see [frame accounting](reproducibility.md#frames-decisions-and-schedules).
+Schedules are evaluated in policy decision steps, while training budgets are specified in environment frames. With the default `action_repeat=2`, these counts differ by a factor of two.
 
 ## Implementation Map
 

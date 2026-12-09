@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: >-
-  If you use the SAGE software, please cite this repository. Paper citation
-  details will be added when the manuscript becomes publicly available.
+  If you use SAGE in your research, please cite the paper listed in
+  preferred-citation.
 type: software
 repository-code: "https://github.com/Jamekais/SAGE"
 title: "SAGE: State-Assisted Guidance for Efficient Visual Reinforcement Learning"
@@ -11,12 +11,30 @@ authors:
 license: MIT
 abstract: >-
   SAGE trains pixel-based policies with guidance from a teacher that observes
-  simulator state. This repository includes training code, a subset of the
-  paper's figure data, exported evaluation weights, and saved evaluation
-  reports and videos for DeepMind Control Suite, Adroit, and Meta-World.
+  simulator state. This repository includes training code, numerical figure
+  data, exported evaluation weights, and saved evaluation reports and videos
+  for DeepMind Control Suite, Adroit, and Meta-World.
   Bundled third-party components retain their respective licenses as
-  documented in THIRD_PARTY_NOTICES.md.
+  documented in the README's License and Acknowledgements section.
 keywords:
   - reinforcement learning
   - visual control
   - state-guided learning
+preferred-citation:
+  type: generic
+  title: "State-Assisted Guidance for Efficient Visual Reinforcement Learning"
+  authors:
+    - family-names: Jing
+      given-names: Xiaosong
+    - family-names: Wang
+      given-names: Zeyu
+    - family-names: Li
+      given-names: Xin
+    - family-names: Liu
+      given-names: Jiamu
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2612.11022"
+      description: "arXiv preprint (cs.LG)"
+  url: "https://arxiv.org/abs/2612.11022"

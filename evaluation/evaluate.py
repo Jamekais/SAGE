@@ -21,8 +21,8 @@ from envs import make_environment, normalize_task
 
 # ==================== Edit these settings, then run ====================
 PROJECT_ROOT = Path(__file__).resolve().parent
-BENCHMARK = 'dmc'                 # See README.md for environment setup and switching.
-TASK_NAME = 'humanoid_run'         # Available tasks are listed in README.md.
+BENCHMARK = 'dmc'                 # Environment setup: docs/installation.md (repository root).
+TASK_NAME = 'humanoid_run'         # Choose a weight filename in weights/<benchmark>/, without .pt.
 WEIGHTS_PATH = PROJECT_ROOT / 'weights' / BENCHMARK / (normalize_task(BENCHMARK, TASK_NAME) + '.pt')
 DEVICE = 'cuda:0' if torch.cuda.is_available() else 'cpu'
 NUM_EPISODES = 20

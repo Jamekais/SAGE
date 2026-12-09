@@ -4,6 +4,7 @@ import glob
 import os
 import random
 from collections import deque
+from pathlib import Path
 
 # Select EGL before importing dm_control.
 os.environ["MKL_SERVICE_FORCE_INTEL"] = "1"
@@ -19,7 +20,8 @@ from dm_env import specs
 
 from envs.timestep import ExtendedTimeStep
 
-_DISTRACTOR_VIDEO_DIRECTORY = "./distractors/"
+# Resolve from the repository so Hydra's working-directory changes do not affect loading.
+_DISTRACTOR_VIDEO_DIRECTORY = str(Path(__file__).resolve().parents[1] / "distractors")
 _DISTRACTOR_FRAME_COUNT = 50_000
 
 

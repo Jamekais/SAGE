@@ -24,7 +24,7 @@ seed: 5
 device: cuda:0
 feature_dim: 50
 image_width: 84
-noise: False  # DMC background distractors require MP4 videos in ./distractors/.
+noise: False  # Set True to use DMC background videos from distractors/.
 exp_name: ${method}_${task_name}_${seed}
 
 hydra:

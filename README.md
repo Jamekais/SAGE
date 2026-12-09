@@ -8,9 +8,9 @@ Official PyTorch implementation of **SAGE**. Simulator-provided physical states 
 
 ![SAGE vision-only evaluation in a gapless two-row, six-column grid: DMC Humanoid Run, Walk, Stand and Dog Walk, Stand, Trot above; Meta-World Hand Insert, Soccer, Disassemble and Adroit Pen, Door, Hammer below.](assets/demos/sage-demo.gif)
 
-*Vision-only evaluation on DMC, Meta-World, and Adroit. Looped excerpts from selected episodes; see the [full videos and selection protocol](evaluation/README.md#weights-and-saved-results).*
+*Vision-only evaluation on DMC, Meta-World, and Adroit. Looped excerpts from selected episodes; see the [full evaluation videos](evaluation/results/).*
 
-**Paper:** A public manuscript link and paper citation will be added when available. Software citation metadata is provided in [CITATION.cff](CITATION.cff).
+**Paper:** [State-Assisted Guidance for Efficient Visual Reinforcement Learning](https://arxiv.org/abs/2612.11022) (arXiv:2612.11022).
 
 ## Method Overview
 
@@ -57,20 +57,19 @@ The supplied learning curves compare SAGE with DreamerV3, TD-MPC2, and TACO on *
 
 *Success rates on Pen, Door, and Hammer.*
 
-The [data/](data/README.md) directory releases a **subset of the figure data**, including additional comparisons with state-assisted methods, background distractions, and state-based SAC. The [figure asset guide](assets/figures/README.md) documents the vector panels used above and their assembly. See [reproducibility and artifact scope](docs/reproducibility.md) for the distinction between training curves, configuration budgets, and checkpoint evaluations.
+**Data availability:** All supporting data for this work are publicly available in this repository. The [data/](data/) directory provides numerical figure data, including ablation experiments and comparisons with state-assisted methods, background distractions, and state-based SAC.
 
 ## Evaluate a Checkpoint
 
 [evaluation/](evaluation/README.md) provides **13 exported SAGE checkpoints**, an evaluation entry point using the shared root-level implementation, saved JSON reports, and MP4 videos. They cover all six DMC tasks, all four Meta-World tasks, and all three Adroit tasks above.
 
-After cloning, download the actual weights with Git LFS and verify the artifacts from the repository root:
+After cloning, download the actual weights with Git LFS from the repository root:
 
 ```bash
 git clone https://github.com/Jamekais/SAGE.git
 cd SAGE
 git lfs install --local
 git lfs pull
-sha256sum --check SHA256SUMS
 ```
 
 Prepare the [DMC/Adroit environment](docs/installation.md#1-dmc-and-adroit-environment), then evaluate the default Humanoid Run checkpoint:
@@ -83,7 +82,7 @@ python evaluation/evaluate.py
 
 Edit `BENCHMARK`, `TASK_NAME`, and `DEVICE` at the top of [evaluation/evaluate.py](evaluation/evaluate.py) to select another task. Adroit also requires the [MuJoCo 2.1 setup](docs/installation.md#5-running-adroit-experiments); Meta-World uses the separate `mw` environment.
 
-Saved reports evaluate **individual checkpoints for 20 episodes with environment seed 1000**. They have a different scope from the training curves averaged over four training seeds. The [evaluation guide](evaluation/README.md) lists measured scores, weight formats, preprocessing, success definitions, video selection, and validation commands.
+Saved reports evaluate **individual checkpoints for 20 episodes with environment seed 1000**. They have a different scope from the training curves averaged over four training seeds. See the [evaluation guide](evaluation/README.md) for running evaluation and recording videos.
 
 ## Train SAGE
 
@@ -105,7 +104,9 @@ export LD_LIBRARY_PATH="$CONDA_PREFIX/lib:/usr/lib/nvidia"
 python train.py task@_global_=basketball device=cuda:0 seed=0
 ```
 
-Both scripts automatically resume an existing `snapshot.pt` in the selected output directory. For an independent run, use a new `hydra.run.dir`. The [reproducibility guide](docs/reproducibility.md) describes output files, frame and schedule units, and the scope of previous validation. Fresh environment installation and full benchmark reproduction remain to be validated.
+For DMC background-video distractions, keep the MP4 files in [distractors/](distractors/) and set `noise: True` in [cfgs/config.yaml](cfgs/config.yaml), or pass `noise=True` when running `train.py`. This option is disabled by default.
+
+Both scripts automatically resume an existing `snapshot.pt` in the selected output directory. For an independent run, use a new `hydra.run.dir`. Fresh environment installation and full benchmark reproduction remain to be validated.
 
 ## Repository Guide
 
@@ -116,20 +117,44 @@ Both scripts automatically resume an existing `snapshot.pt` in the selected outp
 | [train.py](train.py), [train_adroit.py](train_adroit.py) | Training entry points for DMC/Meta-World and Adroit |
 | [envs/](envs/) | Benchmark wrappers and state/pixel observations |
 | [evaluation/](evaluation/README.md) | Exported weights, evaluation entry point, reports, videos, and tests |
-| [data/](data/README.md) | Partial release of numerical figure data |
-| [assets/figures/](assets/figures/README.md) | Four SVG figures and their source provenance |
-| [assets/demos/](assets/demos/README.md) | Homepage evaluation GIF, source clips, and regeneration instructions |
-| [docs/](docs/README.md) | Installation, method notes, reproducibility, and publication guidance |
+| [data/](data/) | Numerical figure data |
+| [distractors/](distractors/) | MP4 background videos for DMC experiments with `noise=True` |
+| [assets/figures/](assets/figures/) | Four SVG figures and their source manifest |
+| [assets/demos/](assets/demos/) | Homepage evaluation GIF, source configuration, and manifest |
+| [docs/](docs/) | Installation and method notes |
 | [scripts/](scripts/) | Optional SVG assembly and evaluation GIF generation |
 | [rrl-dependencies/](rrl-dependencies/), [rrl_local/](rrl_local/) | Bundled Adroit dependencies and wrappers |
-| [LICENSES/](LICENSES/), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | Third-party licenses, attribution, and provenance |
+| [LICENSES/](LICENSES/) | Third-party license texts |
 
 ## Citation
 
-If you use SAGE's implementation or released artifacts in your research, please cite this repository using [CITATION.cff](CITATION.cff). The paper citation will be added when the manuscript becomes publicly available.
+If you use SAGE in your research, please cite our paper:
+
+```bibtex
+@misc{jing2026sage,
+  title={State-Assisted Guidance for Efficient Visual Reinforcement Learning},
+  author={Xiaosong Jing and Zeyu Wang and Xin Li and Jiamu Liu},
+  year={2026},
+  eprint={2612.11022},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2612.11022}
+}
+```
+
+[CITATION.cff](CITATION.cff) provides machine-readable software metadata and lists the arXiv preprint as the preferred citation.
 
 ## License and Acknowledgements
 
-The original SAGE implementation is licensed under the [MIT License](LICENSE), with copyright held by Xiaosong Jing. Bundled dependencies retain their respective licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [LICENSES/](LICENSES/).
+The original SAGE implementation is licensed under the [MIT License](LICENSE), with copyright held by Xiaosong Jing. Third-party components retain their original copyright notices and licenses:
 
-We thank the [DrM](https://github.com/XuGW-Kevin/DrM), [DrQ-v2](https://github.com/facebookresearch/drqv2), and [RRL](https://github.com/facebookresearch/RRL) authors for shared utilities and Adroit infrastructure, and the contributors to [mj_envs](https://github.com/vikashplus/mj_envs), [mjrl](https://github.com/aravindr93/mjrl), [Adroit](https://github.com/vikashplus/Adroit), [DeepMind Control Suite](https://github.com/google-deepmind/dm_control), [Meta-World](https://github.com/Farama-Foundation/Metaworld), and [MuJoCo](https://github.com/google-deepmind/mujoco).
+| Component | Use in SAGE | License |
+| --- | --- | --- |
+| [DrM](https://github.com/XuGW-Kevin/DrM) | Shared utilities and Adroit integration | [MIT](LICENSES/DrM-MIT.txt) |
+| [DrQ-v2](https://github.com/facebookresearch/drqv2) | Shared utilities | [MIT](LICENSES/DrQv2-MIT.txt) |
+| [RRL](https://github.com/facebookresearch/RRL), [mj_envs](https://github.com/vikashplus/mj_envs), [mjrl](https://github.com/aravindr93/mjrl), [Adroit](https://github.com/vikashplus/Adroit) | Bundled dependencies and RRL-derived wrappers obtained through DrM | Apache-2.0: [RRL](rrl-dependencies/LICENSE), [mj_envs](rrl-dependencies/mj_envs/LICENSE), [mjrl](rrl-dependencies/mjrl/LICENSE), [Adroit](rrl-dependencies/mj_envs/dependencies/Adroit/LICENSE) |
+| [MuJoCo 2.1](https://github.com/google-deepmind/mujoco) | Bundled binary archive; Copyright 2021 DeepMind Technologies Limited | [Apache-2.0](LICENSES/MuJoCo-2.1.0-Apache-2.0.txt) |
+
+DrM contributions to the local Adroit wrappers retain the DrM MIT notice alongside the inherited RRL Apache-2.0 terms. Local wrapper modifications are marked in the source. MuJoCo's embedded third-party notices remain inside the distributed archive.
+
+We thank these projects and the contributors to [DeepMind Control Suite](https://github.com/google-deepmind/dm_control) and [Meta-World](https://github.com/Farama-Foundation/Metaworld) for their shared code and benchmark environments.

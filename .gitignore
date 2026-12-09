@@ -38,9 +38,6 @@ dist/
 /rrl-dependencies/experiment_logs/
 /rrl-dependencies/test
 
-# Local videos used as DMC background distractors.
-/distractors/
-
 # Local environment variables.
 .env
 .env.*

@@ -1,6 +1,6 @@
 # Installation
 
-[Project overview](../README.md) · [Reproducibility](reproducibility.md) · [Checkpoint evaluation](../evaluation/README.md)
+[Project overview](../README.md) · [Method notes](method.md) · [Checkpoint evaluation](../evaluation/README.md)
 
 Run shell commands from the repository root unless a command explicitly changes directories.
 
@@ -298,8 +298,6 @@ The following versions were recorded from the working Python 3.10 environment. P
 | `tqdm` | `4.67.3` |
 
 </details>
-
-A short training run was validated in the existing environment. The published Meta-World 3.0.0 package was also checked for reset, rendering, one environment step, and state dimensions on all four configured Meta-World tasks. These checks do not establish that a fresh installation of the full environment is reproducible. Gymnasium emitted observation-space warnings for the underlying Meta-World observations during these checks; the runs completed, and the extracted SAGE state vectors passed their shape and finite-value checks.
 
 ### 6.3 Run Meta-World Experiments
 
